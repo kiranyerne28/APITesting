@@ -1,0 +1,351 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="30" passed="30" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-17T18:05:35 IST" name="Product API Test Suite" finished-at="2025-08-17T18:05:39 IST" duration-ms="4635">
+    <groups>
+    </groups>
+    <test started-at="2025-08-17T18:05:35 IST" name="APITesting" finished-at="2025-08-17T18:05:39 IST" duration-ms="4635">
+      <class name="apitestingsuite.ProductAPITesting">
+        <test-method is-config="true" signature="setUpReport()[pri:0, instance:apitestingsuite.ProductAPITesting@1f43cab7]" started-at="2025-08-17T18:05:35 IST" name="setUpReport" finished-at="2025-08-17T18:05:35 IST" duration-ms="368" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpReport -->
+        <test-method signature="addProduct(org.json.JSONObject)[pri:0, instance:apitestingsuite.ProductAPITesting@1f43cab7]" started-at="2025-08-17T18:05:35 IST" name="addProduct" data-provider="testData" finished-at="2025-08-17T18:05:35 IST" duration-ms="262" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{"amount":15000,"name":"Mobile","id":1}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addProduct -->
+        <test-method signature="addProduct(org.json.JSONObject)[pri:0, instance:apitestingsuite.ProductAPITesting@1f43cab7]" started-at="2025-08-17T18:05:35 IST" name="addProduct" data-provider="testData" finished-at="2025-08-17T18:05:35 IST" duration-ms="184" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{"amount":60000,"name":"Laptop","id":2}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addProduct -->
+        <test-method signature="addProduct(org.json.JSONObject)[pri:0, instance:apitestingsuite.ProductAPITesting@1f43cab7]" started-at="2025-08-17T18:05:35 IST" name="addProduct" data-provider="testData" finished-at="2025-08-17T18:05:36 IST" duration-ms="143" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{"amount":40000,"name":"SmartTv","id":3}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addProduct -->
+        <test-method signature="addProduct(org.json.JSONObject)[pri:0, instance:apitestingsuite.ProductAPITesting@1f43cab7]" started-at="2025-08-17T18:05:36 IST" name="addProduct" data-provider="testData" finished-at="2025-08-17T18:05:36 IST" duration-ms="150" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{"amount":45000,"name":"TV","id":4}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addProduct -->
+        <test-method signature="addProduct(org.json.JSONObject)[pri:0, instance:apitestingsuite.ProductAPITesting@1f43cab7]" started-at="2025-08-17T18:05:36 IST" name="addProduct" data-provider="testData" finished-at="2025-08-17T18:05:36 IST" duration-ms="116" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{"amount":3500,"name":"Headphone","id":5}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addProduct -->
+        <test-method signature="deleteProductById(org.json.JSONObject)[pri:0, instance:apitestingsuite.ProductAPITesting@1f43cab7]" started-at="2025-08-17T18:05:36 IST" name="deleteProductById" data-provider="testData" finished-at="2025-08-17T18:05:36 IST" duration-ms="128" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{"amount":15000,"name":"Mobile","id":1}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteProductById -->
+        <test-method signature="deleteProductById(org.json.JSONObject)[pri:0, instance:apitestingsuite.ProductAPITesting@1f43cab7]" started-at="2025-08-17T18:05:36 IST" name="deleteProductById" data-provider="testData" finished-at="2025-08-17T18:05:36 IST" duration-ms="129" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{"amount":60000,"name":"Laptop","id":2}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteProductById -->
+        <test-method signature="deleteProductById(org.json.JSONObject)[pri:0, instance:apitestingsuite.ProductAPITesting@1f43cab7]" started-at="2025-08-17T18:05:36 IST" name="deleteProductById" data-provider="testData" finished-at="2025-08-17T18:05:36 IST" duration-ms="103" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{"amount":40000,"name":"SmartTv","id":3}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteProductById -->
+        <test-method signature="deleteProductById(org.json.JSONObject)[pri:0, instance:apitestingsuite.ProductAPITesting@1f43cab7]" started-at="2025-08-17T18:05:36 IST" name="deleteProductById" data-provider="testData" finished-at="2025-08-17T18:05:36 IST" duration-ms="116" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{"amount":45000,"name":"TV","id":4}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteProductById -->
+        <test-method signature="deleteProductById(org.json.JSONObject)[pri:0, instance:apitestingsuite.ProductAPITesting@1f43cab7]" started-at="2025-08-17T18:05:36 IST" name="deleteProductById" data-provider="testData" finished-at="2025-08-17T18:05:36 IST" duration-ms="127" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{"amount":3500,"name":"Headphone","id":5}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteProductById -->
+        <test-method signature="getProductByName(org.json.JSONObject)[pri:0, instance:apitestingsuite.ProductAPITesting@1f43cab7]" started-at="2025-08-17T18:05:36 IST" name="getProductByName" data-provider="testData" finished-at="2025-08-17T18:05:37 IST" duration-ms="116" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{"amount":15000,"name":"Mobile","id":1}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getProductByName -->
+        <test-method signature="getProductByName(org.json.JSONObject)[pri:0, instance:apitestingsuite.ProductAPITesting@1f43cab7]" started-at="2025-08-17T18:05:37 IST" name="getProductByName" data-provider="testData" finished-at="2025-08-17T18:05:37 IST" duration-ms="122" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{"amount":60000,"name":"Laptop","id":2}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getProductByName -->
+        <test-method signature="getProductByName(org.json.JSONObject)[pri:0, instance:apitestingsuite.ProductAPITesting@1f43cab7]" started-at="2025-08-17T18:05:37 IST" name="getProductByName" data-provider="testData" finished-at="2025-08-17T18:05:37 IST" duration-ms="106" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{"amount":40000,"name":"SmartTv","id":3}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getProductByName -->
+        <test-method signature="getProductByName(org.json.JSONObject)[pri:0, instance:apitestingsuite.ProductAPITesting@1f43cab7]" started-at="2025-08-17T18:05:37 IST" name="getProductByName" data-provider="testData" finished-at="2025-08-17T18:05:37 IST" duration-ms="119" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{"amount":45000,"name":"TV","id":4}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getProductByName -->
+        <test-method signature="getProductByName(org.json.JSONObject)[pri:0, instance:apitestingsuite.ProductAPITesting@1f43cab7]" started-at="2025-08-17T18:05:37 IST" name="getProductByName" data-provider="testData" finished-at="2025-08-17T18:05:37 IST" duration-ms="112" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{"amount":3500,"name":"Headphone","id":5}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getProductByName -->
+        <test-method signature="updateProduct(org.json.JSONObject)[pri:0, instance:apitestingsuite.ProductAPITesting@1f43cab7]" started-at="2025-08-17T18:05:37 IST" name="updateProduct" data-provider="testData" finished-at="2025-08-17T18:05:37 IST" duration-ms="112" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{"amount":15000,"name":"Mobile","id":1}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateProduct -->
+        <test-method signature="updateProduct(org.json.JSONObject)[pri:0, instance:apitestingsuite.ProductAPITesting@1f43cab7]" started-at="2025-08-17T18:05:37 IST" name="updateProduct" data-provider="testData" finished-at="2025-08-17T18:05:37 IST" duration-ms="104" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{"amount":60000,"name":"Laptop","id":2}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateProduct -->
+        <test-method signature="updateProduct(org.json.JSONObject)[pri:0, instance:apitestingsuite.ProductAPITesting@1f43cab7]" started-at="2025-08-17T18:05:37 IST" name="updateProduct" data-provider="testData" finished-at="2025-08-17T18:05:37 IST" duration-ms="103" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{"amount":40000,"name":"SmartTv","id":3}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateProduct -->
+        <test-method signature="updateProduct(org.json.JSONObject)[pri:0, instance:apitestingsuite.ProductAPITesting@1f43cab7]" started-at="2025-08-17T18:05:37 IST" name="updateProduct" data-provider="testData" finished-at="2025-08-17T18:05:37 IST" duration-ms="98" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{"amount":45000,"name":"TV","id":4}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateProduct -->
+        <test-method signature="updateProduct(org.json.JSONObject)[pri:0, instance:apitestingsuite.ProductAPITesting@1f43cab7]" started-at="2025-08-17T18:05:37 IST" name="updateProduct" data-provider="testData" finished-at="2025-08-17T18:05:38 IST" duration-ms="115" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{"amount":3500,"name":"Headphone","id":5}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateProduct -->
+        <test-method signature="viewAllProducts(org.json.JSONObject)[pri:0, instance:apitestingsuite.ProductAPITesting@1f43cab7]" started-at="2025-08-17T18:05:38 IST" name="viewAllProducts" data-provider="testData" finished-at="2025-08-17T18:05:38 IST" duration-ms="114" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{"amount":15000,"name":"Mobile","id":1}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- viewAllProducts -->
+        <test-method signature="viewAllProducts(org.json.JSONObject)[pri:0, instance:apitestingsuite.ProductAPITesting@1f43cab7]" started-at="2025-08-17T18:05:38 IST" name="viewAllProducts" data-provider="testData" finished-at="2025-08-17T18:05:38 IST" duration-ms="113" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{"amount":60000,"name":"Laptop","id":2}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- viewAllProducts -->
+        <test-method signature="viewAllProducts(org.json.JSONObject)[pri:0, instance:apitestingsuite.ProductAPITesting@1f43cab7]" started-at="2025-08-17T18:05:38 IST" name="viewAllProducts" data-provider="testData" finished-at="2025-08-17T18:05:38 IST" duration-ms="101" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{"amount":40000,"name":"SmartTv","id":3}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- viewAllProducts -->
+        <test-method signature="viewAllProducts(org.json.JSONObject)[pri:0, instance:apitestingsuite.ProductAPITesting@1f43cab7]" started-at="2025-08-17T18:05:38 IST" name="viewAllProducts" data-provider="testData" finished-at="2025-08-17T18:05:38 IST" duration-ms="98" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{"amount":45000,"name":"TV","id":4}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- viewAllProducts -->
+        <test-method signature="viewAllProducts(org.json.JSONObject)[pri:0, instance:apitestingsuite.ProductAPITesting@1f43cab7]" started-at="2025-08-17T18:05:38 IST" name="viewAllProducts" data-provider="testData" finished-at="2025-08-17T18:05:38 IST" duration-ms="102" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{"amount":3500,"name":"Headphone","id":5}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- viewAllProducts -->
+        <test-method signature="viewProductById(org.json.JSONObject)[pri:0, instance:apitestingsuite.ProductAPITesting@1f43cab7]" started-at="2025-08-17T18:05:38 IST" name="viewProductById" data-provider="testData" finished-at="2025-08-17T18:05:38 IST" duration-ms="107" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{"amount":15000,"name":"Mobile","id":1}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- viewProductById -->
+        <test-method signature="viewProductById(org.json.JSONObject)[pri:0, instance:apitestingsuite.ProductAPITesting@1f43cab7]" started-at="2025-08-17T18:05:38 IST" name="viewProductById" data-provider="testData" finished-at="2025-08-17T18:05:38 IST" duration-ms="108" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{"amount":60000,"name":"Laptop","id":2}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- viewProductById -->
+        <test-method signature="viewProductById(org.json.JSONObject)[pri:0, instance:apitestingsuite.ProductAPITesting@1f43cab7]" started-at="2025-08-17T18:05:38 IST" name="viewProductById" data-provider="testData" finished-at="2025-08-17T18:05:38 IST" duration-ms="119" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{"amount":40000,"name":"SmartTv","id":3}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- viewProductById -->
+        <test-method signature="viewProductById(org.json.JSONObject)[pri:0, instance:apitestingsuite.ProductAPITesting@1f43cab7]" started-at="2025-08-17T18:05:38 IST" name="viewProductById" data-provider="testData" finished-at="2025-08-17T18:05:39 IST" duration-ms="121" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{"amount":45000,"name":"TV","id":4}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- viewProductById -->
+        <test-method signature="viewProductById(org.json.JSONObject)[pri:0, instance:apitestingsuite.ProductAPITesting@1f43cab7]" started-at="2025-08-17T18:05:39 IST" name="viewProductById" data-provider="testData" finished-at="2025-08-17T18:05:39 IST" duration-ms="125" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{"amount":3500,"name":"Headphone","id":5}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- viewProductById -->
+        <test-method is-config="true" signature="tearDownReport()[pri:0, instance:apitestingsuite.ProductAPITesting@1f43cab7]" started-at="2025-08-17T18:05:39 IST" name="tearDownReport" finished-at="2025-08-17T18:05:39 IST" duration-ms="457" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownReport -->
+      </class> <!-- apitestingsuite.ProductAPITesting -->
+    </test> <!-- APITesting -->
+  </suite> <!-- Product API Test Suite -->
+</testng-results>

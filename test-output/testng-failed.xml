@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Product API Test Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="APITesting(failed)">
+    <classes>
+      <class name="apitestingsuite.ProductAPITesting">
+        <methods>
+          <include name="updateProduct" invocation-numbers="0 1 2 3 4"/>
+          <include name="setUpReport"/>
+          <include name="tearDownReport"/>
+        </methods>
+      </class> <!-- apitestingsuite.ProductAPITesting -->
+    </classes>
+  </test> <!-- APITesting(failed) -->
+</suite> <!-- Failed suite [Product API Test Suite] -->

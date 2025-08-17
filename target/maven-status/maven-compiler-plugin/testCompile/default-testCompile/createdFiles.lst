@@ -1,0 +1,4 @@
+apitestingsuite\ProductAPITesting.class
+apitestingsuite\ProductAPIDataProvider.class
+apitestingsuite\RequestSetup.class
+apitestingsuite\AuthAccessCode.class

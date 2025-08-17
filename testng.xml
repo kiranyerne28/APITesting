@@ -1,0 +1,11 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Product API Test Suite" parallel="false">
+
+    <test name="APITesting">
+        <classes>
+            <!-- Your class that has getProductByName -->
+            <class name="apitestingsuite.ProductAPITesting"/>
+        </classes>
+    </test>
+
+</suite>
